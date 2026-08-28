@@ -1,0 +1,43 @@
+/* ccs document */
+@charset "UTF-8";
+
+/* configuraciones generales */
+
+@font-face {
+    font-family: "caveat semibold";
+    src: url(fuentes/Caveat-SemiBold.ttf) format(truetype); 
+    font-weight: bolder;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "caveat regular";
+    src: url(fuentes/Caveat-Regular.ttf) format(truetype); 
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "montserrat regular";
+    src: url(fuentes/Montserrat-Regular.ttf) format(truetype); 
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    font-family: "montserrat", sans-serif;
+}
+/* aca empiezan las aplicaciones */
+
+h1 {
+    font-family: "caveat", cursive;
+}
+body {
+    background-color: #F5EBDD;
+}
+
+.puesto {
+    background-color: #8B5A3C;
+    padding: 20px;
+    color: white;
+}
