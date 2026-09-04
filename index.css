@@ -1,43 +1,85 @@
-/* ccs document */
+/* CSS document */
 @charset "UTF-8";
 
 /* configuraciones generales */
-
 @font-face {
-    font-family: "caveat semibold";
-    src: url(fuentes/Caveat-SemiBold.ttf) format(truetype); 
-    font-weight: bolder;
+    font-family: "Caveat";
+    src: url(fuentes/Caveat-Regular.ttf) format(truetype);
+    font-weight: 400;
     font-style: normal;
 }
 
 @font-face {
-    font-family: "caveat regular";
-    src: url(fuentes/Caveat-Regular.ttf) format(truetype); 
-    font-weight: normal;
+    font-family: "Caveat";
+    src: url(fuentes/Caveat-SemiBold.ttf) format(truetype);
+    font-weight: 600;
     font-style: normal;
 }
 
 @font-face {
-    font-family: "montserrat regular";
-    src: url(fuentes/Montserrat-Regular.ttf) format(truetype); 
-    font-weight: normal;
+    font-family: "Montserrat";
+    src: url(fuentes/Montserrat-Regular.ttf) format(truetype);
+    font-weight: 400;
     font-style: normal;
 }
 
+/* configuración general de la página */
 * {
-    font-family: "montserrat", sans-serif;
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
 }
-/* aca empiezan las aplicaciones */
+
+/* acá empiezan las aplicaciones */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 60px;
+    margin-top: 60px;
+    margin-left: 60px;
+}
 
 h1 {
-    font-family: "caveat", cursive;
+    font-family: "Caveat", cursive;
+    font-size: 50px;
+    color: #724c30;
 }
+
 body {
     background-color: #F5EBDD;
 }
 
 .puesto {
-    background-color: #8B5A3C;
+    background-color: #c68e65;
     padding: 20px;
     color: white;
+}
+
+main {
+    display: flex;
+    gap: 60px;
+    padding: 60px;
+}
+
+.columna-izquierda {
+    width: 25%;
+}
+
+.columna-derecha {
+    width: 75%;
+}
+
+footer {
+    width: 35%;
+    margin-left: 60px;
+}
+
+h2,
+h3 {
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+    color: #724c30;
+
 }
